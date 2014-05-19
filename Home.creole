@@ -29,23 +29,3 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## ./query03.sh
 ## ./query04.sh
 ## ./query05.sh
-
-== Running Examples Inside a Java Code ==
-There are two ways of running Morph inside a java code, either using a properties file or an instance of a properties class.
-== Running Examples Inside a Java Code Using a Properties File ==
-See Source Tab ->  morph / odemapster-r2rml-rdb-querytranslator / src / test / java / es / upm / fi / dia / oeg / morph / querytranslator / test / ExampleWithPropertiesFile.java 
-== Running Examples Inside a Java Code Using a Properties Instance ==
-See Source Tab ->  morph / odemapster-r2rml-rdb-querytranslator / src / test / java / es / upm / fi / dia / oeg / morph / querytranslator / test / ExampleWithoutPropertiesFile.java 
-
-== Running R2RML Test Cases From Command Line ==
-The R2RML Test Cases can be found at: http://www.w3.org/2001/sw/rdb2rdf/test-cases/
-
-# Download and unzip the test cases files
-## wget https://github.com/fpriyatna/morph/releases/download/v2.9.39/R2RMLTS.zip
-# Import all the the SQL files into your MySQL database
-## /opt/lampp/bin/mysql -uroot < XXX.mysql.sql
-# Run the test cases
-## cd R2RMLTS
-## R2RMLTC0002a.bat
-## R2RMLTC0002b.bat
-## R2RMLTC0003a.bat
