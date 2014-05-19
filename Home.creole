@@ -4,22 +4,22 @@
 ## mkdir morph
 ## cd morph
 # Download the library files used by Morph
-## wget https://github.com/fpriyatna/odemapster/releases/download/v2.9-26/lib.zip
+## wget https://www.dropbox.com/s/rifzput54i377bt/lib.zip
 ## unzip lib.zip
 # Download the latest Morph jar file and rename it to morph.jar
-## wget https://github.com/fpriyatna/morph/releases/download/v2.9.40/morph-2.9-40.jar
+## wget https://www.dropbox.com/s/dheytzpsp9996zx/morph-rdb-3.2.2.jar
 ## unlink morph.jar
-## ln -s morph-2.9-40 morph.jar
+## ln -s morph-rdb-3.2.2.jar morph.jar
 
 == Running Examples From Command Line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
 
 # Download the SQL example file
-## wget https://github.com/fpriyatna/odemapster/releases/download/v2.9-26/morph_example.sql
+## wget https://www.dropbox.com/s/kxxrtvazrtoglyr/morph_example.sql
 # Import the SQL file into your MySQL database
 ## /opt/lampp/bin/mysql -uroot < morph_example.sql
 # Download the example file containing mapping, query, and properties files
-## wget https://github.com/fpriyatna/odemapster/releases/download/v2.9-26/examples.zip
+## wget https://www.dropbox.com/s/pu5iym6c5e4z0qy/examples.zip
 ## unzip examples.zip
 ## cd examples
 # Run the example
