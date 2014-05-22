@@ -4,7 +4,7 @@
 ## mkdir morph
 ## cd morph
 # Download the library files used by Morph
-## click "raw" on this page https://github.com/oeg-upm/morph-rdb/blob/master/morph-example/lib.zip
+## go to https://github.com/oeg-upm/morph-rdb/blob/master/morph-example/lib.zip and click the "raw" button
 ## unzip lib.zip
 # Download the latest Morph jar file and rename it to morph.jar
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.2.5/morph-rdb-3.2.5.jar
@@ -19,7 +19,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 # Import the SQL file into your MySQL database
 ## /opt/lampp/bin/mysql -uroot < morph_example.sql
 # Download the example file containing mapping, query, and properties files
-## click "raw" on this page https://github.com/oeg-upm/morph-rdb/blob/master/morph-example/examples.zip
+## go to https://github.com/oeg-upm/morph-rdb/blob/master/morph-example/examples.zip and click the "raw" button
 ## unzip examples.zip
 ## cd examples
 # Run the example
