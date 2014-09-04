@@ -22,7 +22,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## go to https://github.com/oeg-upm/morph-rdb/blob/master/morph-example/examples.zip and click the "raw" button
 ## unzip examples.zip
 ## cd examples
-# Run the example
+# Run the example (editing the *.properties files according to your database configuration)
 ## ./batch.sh
 ## ./query01.sh
 ## ./query02.sh
