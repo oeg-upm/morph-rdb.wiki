@@ -11,6 +11,8 @@
 ## unlink morph.jar
 ## ln -s morph-rdb-3.2.2.jar morph.jar
 
+**Note: **The last two steps (3.ii and 3.iii) seem not to be required anymore.
+
 == Running Examples From Command Line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
 
