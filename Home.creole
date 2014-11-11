@@ -11,8 +11,6 @@
 ## unlink morph.jar
 ## ln -s morph-rdb-3.2.5.jar morph.jar
 
-**Note: **The last two steps (3.ii and 3.iii) seem not to be required anymore.
-
 == Running Examples From Command Line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
 
@@ -25,7 +23,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## wget https://github.com/oeg-upm/morph-rdb/raw/master/morph-examples/examples.zip
 ## unzip examples.zip
 ## cd examples
-# Editing the *.r2rml.properties files according to your database configuration
+# Edit the *.r2rml.properties files according to your database configuration
 # Run the example
 ## ./batch.sh
 ## ./query01.sh
