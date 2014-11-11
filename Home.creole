@@ -17,7 +17,7 @@
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
 
 # Download the SQL example file
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.2.2/morph_example.sql
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.2.5/morph_example.sql
 # Import the SQL file into your MySQL database
 ## /opt/lampp/bin/mysql -uroot < morph_example.sql
 ### Note that "/opt/lampp/bin/mysql" must be replaced with the path to your mysql binary and "-uroot" must be replaced with your credentials (e.g., "-umyuser -p" or "-umyuser -pmypassword") 
