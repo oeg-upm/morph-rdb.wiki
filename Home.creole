@@ -4,7 +4,7 @@
 ## mkdir morph
 ## cd morph
 # Download the library files used by Morph
-## go to https://github.com/oeg-upm/morph-rdb/blob/master/morph-example/lib.zip and click the "raw" button
+## go to https://github.com/oeg-upm/morph-rdb/blob/master/morph-examples/lib.zip and click the "raw" button
 ## unzip lib.zip
 # Download the latest Morph jar file and rename it to morph.jar
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.2.5/morph-rdb-3.2.5.jar
