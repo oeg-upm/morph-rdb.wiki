@@ -7,7 +7,7 @@
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.0/lib.zip
 ## unzip lib.zip
 # Download the latest Morph jar file and rename it to morph.jar
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.2.5/morph-rdb-3.2.5.jar
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.0/morph-rdb-3.5.0.jar
 ## unlink morph.jar
 ## ln -s morph-rdb-3.2.5.jar morph.jar
 
