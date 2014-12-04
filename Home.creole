@@ -9,7 +9,7 @@
 # Download the latest Morph jar file and rename it to morph.jar
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.0/morph-rdb-3.5.0.jar
 ## unlink morph.jar
-## ln -s morph-rdb-3.2.5.jar morph.jar
+## ln -s morph-rdb-3.5.0.jar morph.jar
 
 == Running Examples From Command Line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
