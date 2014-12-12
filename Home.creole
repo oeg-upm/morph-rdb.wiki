@@ -4,12 +4,12 @@
 ## mkdir morph
 ## cd morph
 # Download the library files used by Morph
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.1/lib.zip
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/lib.zip
 ## unzip lib.zip
 # Download the latest Morph jar file and rename it to morph.jar
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.1/morph-rdb-3.5.1.jar
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/morph-rdb-v3.5.3.jar
 ## unlink morph.jar
-## ln -s morph-rdb-3.5.1.jar morph.jar
+## ln -s morph-rdb-3.5.3.jar morph.jar
 
 == Running Examples From Command Line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
