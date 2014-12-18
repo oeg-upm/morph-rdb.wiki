@@ -37,5 +37,6 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/r2rml-mappings-generator-v1.1.2.jar
 ## mv r2rml-mappings-generator-v1.1.2.jar lib/
 ## cd examples
+## import the database dump files (dXXX.sql)
 ### DirectGraphTC0000.bat (if you are on Windows)
 ### ./DirectGraphTC0000.sh (if you are on Linux)
