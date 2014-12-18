@@ -11,7 +11,7 @@
 ## unlink morph.jar
 ## ln -s morph-rdb-v3.5.3.jar morph.jar
 
-== Running Examples From Command Line ==
+== Running R2RML Mappings Examples From Command Line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
 
 # Download the SQL example file
@@ -31,3 +31,11 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## ./query03.sh
 ## ./query04.sh
 ## ./query05.sh
+
+== Running Direct Mapping Test Cases From Command Line ==
+# Download the latest morph r2rml mappings generator jar file and copy it to the lib folder. Make sure you remove all the older mappings generator jars
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/r2rml-mappings-generator-v1.1.2.jar
+## mv r2rml-mappings-generator-v1.1.2.jar lib/
+## cd examples
+### DirectGraphTC0000.bat (if you are on Windows)
+### ./DirectGraphTC0000.sh (if you are on Linux)
