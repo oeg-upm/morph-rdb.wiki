@@ -33,10 +33,12 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## ./query05.sh
 
 == Running Direct Mapping Test Cases From Command Line ==
+See http://www.w3.org/TR/rdb2rdf-test-cases/
+
 # Download the latest morph r2rml mappings generator jar file and copy it to the lib folder. Make sure you remove all the older mappings generator jars
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/r2rml-mappings-generator-v1.1.2.jar
 ## mv r2rml-mappings-generator-v1.1.2.jar lib/
-## cd examples
-## import the database dump files (dXXX.sql)
-### DirectGraphTC0000.bat (if you are on Windows)
-### ./DirectGraphTC0000.sh (if you are on Linux)
+# import the database dump files (dXXX.sql)
+# Run morph-RDB
+## DirectGraphTC0000.bat (if you are on Windows)
+## ./DirectGraphTC0000.sh (if you are on Linux)
