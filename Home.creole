@@ -38,7 +38,11 @@ See http://www.w3.org/TR/rdb2rdf-test-cases/
 # Download the latest morph r2rml mappings generator jar file and copy it to the lib folder. Make sure you remove all the older mappings generator jars
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/r2rml-mappings-generator-v1.1.2.jar
 ## mv r2rml-mappings-generator-v1.1.2.jar lib/
-# import the database dump files (dXXX.sql)
+# Download and unzip the test cases files
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/testcases.zip
+## unzip testcases.zip
+# import the database dump files (testcases/dXXX.sql)
 # Run morph-RDB
+## cd testcases
 ## DirectGraphTC0000.bat (if you are on Windows)
 ## ./DirectGraphTC0000.sh (if you are on Linux)
