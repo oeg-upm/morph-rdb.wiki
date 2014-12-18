@@ -20,7 +20,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## /opt/lampp/bin/mysql -uroot < morph_example.sql
 ### Note that "/opt/lampp/bin/mysql" must be replaced with the path to your mysql binary and "-uroot" must be replaced with your credentials (e.g., "-umyuser -p" or "-umyuser -pmypassword") 
 # Download the example file containing mapping, query, and properties files
-## wget https://github.com/oeg-upm/morph-rdb/raw/master/morph-examples/examples.zip
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/examples.zip
 ## unzip examples.zip
 ## cd examples
 # Edit the *.r2rml.properties files according to your database configuration
