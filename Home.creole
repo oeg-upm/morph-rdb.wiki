@@ -32,7 +32,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## ./query04.sh
 ## ./query05.sh
 
-== Running Direct Mapping Test Cases From Command Line ==
+== Running Direct Mapping Test Cases Using Automatic Mappings Generator From Command Line ==
 See http://www.w3.org/TR/rdb2rdf-test-cases/
 
 # Download the latest morph r2rml mappings generator jar file and copy it to the lib folder. Make sure you remove all the older mappings generator jars
