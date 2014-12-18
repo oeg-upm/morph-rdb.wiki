@@ -41,7 +41,7 @@ See http://www.w3.org/TR/rdb2rdf-test-cases/
 # Download and unzip the test cases files
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/testcases.zip
 ## unzip testcases.zip
-# import the database dump files (testcases/dXXX.sql)
+# import the database dump files (testcases/DXXX/dXXX.sql)
 # Run morph-RDB
 ## cd testcases
 ## DirectGraphTC0000.bat (if you are on Windows)
