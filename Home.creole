@@ -1,18 +1,22 @@
-== Installing Morph==
+In this page we provide some information that should be useful for users who want to install and make use of morph-RDB from a linux command line.
+ 
+== Installing morph-RDB ==
 
-# Create a new directory for Morph files
+In order to install morph-RDB in your computer, you must follow the following set of instructions:
+
+# Create a new directory for the morph-RDB files
 ## mkdir morph
 ## cd morph
-# Download the library files used by Morph
+# Download the library files used by morph-RDB
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/lib.zip
 ## unzip lib.zip
-# Download the latest Morph jar file and rename it to morph.jar
+# Download the latest morph-RDB jar file and rename it to morph.jar
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/morph-rdb-v3.5.3.jar
 ## unlink morph.jar
 ## ln -s morph-rdb-v3.5.3.jar morph.jar
 
-== Running R2RML Mappings Examples From Command Line ==
-The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf page 16.7
+== Running a set of predefined R2RML mapping examples from the command line ==
+The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf (page 16.7). We expect you to have also a MySQL database installed on your computer or available for your use.
 
 # Download the SQL example file
 ## wget https://github.com/oeg-upm/morph-rdb/raw/master/morph-examples/examples/morph_example.sql
@@ -32,10 +36,10 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## ./query04.sh
 ## ./query05.sh
 
-== Running Direct Mapping Test Cases Using Automatic Mappings Generator From Command Line ==
-See http://www.w3.org/TR/rdb2rdf-test-cases/
+== Running the set of W3C Direct Mapping Test Cases using the morph-RDB automatic mappings generator from a command line ==
+The test cases that we are using in this case are the ones defined at: http://www.w3.org/TR/rdb2rdf-test-cases/
 
-# Download the latest morph r2rml mappings generator jar file and copy it to the lib folder. Make sure you remove all the older mappings generator jars
+# Download the latest morph-RDB R2RML mappings generator jar file and copy it to the lib folder. Make sure you remove all the older mapping generator jars
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/r2rml-mappings-generator-v1.1.2.jar
 ## mv r2rml-mappings-generator-v1.1.2.jar lib/
 # Download and unzip the test cases files
