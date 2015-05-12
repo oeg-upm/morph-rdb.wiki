@@ -8,7 +8,7 @@ In order to install morph-RDB in your computer, you must follow the following se
 ## mkdir morph
 ## cd morph
 # Download the library files used by morph-RDB
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/lib.zip
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.6/lib.zip
 ## unzip lib.zip
 # Download the latest morph-RDB jar file and rename it to morph.jar
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/morph-rdb-v3.5.3.jar
