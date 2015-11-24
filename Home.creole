@@ -40,8 +40,8 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 The test cases that we are using in this case are the ones defined at: http://www.w3.org/TR/rdb2rdf-test-cases/
 
 # Download the latest morph-RDB R2RML mappings generator jar file and copy it to the lib folder. Make sure you remove all the older mapping generator jars
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/r2rml-mappings-generator-v1.1.2.jar
-## mv r2rml-mappings-generator-v1.1.2.jar lib/
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.15/r2rml-mappings-generator-v1.1.6.jar
+## mv r2rml-mappings-generator-*.jar lib/
 # Download and unzip the test cases files
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/testcases.zip
 ## unzip testcases.zip
