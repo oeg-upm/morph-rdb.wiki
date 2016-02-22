@@ -11,9 +11,9 @@ In order to install morph-RDB in your computer, you must follow the following se
 ## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.15/lib.zip
 ## unzip lib.zip
 # Download the latest morph-RDB jar file and rename it to morph.jar
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.15/morph-rdb-dist-3.5.15.jar
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.16/morph-rdb-dist-3.5.16.jar
 ## unlink morph.jar
-## ln -s morph-rdb-dist-3.5.15.jar morph.jar
+## ln -s morph-rdb-dist-3.5.16.jar morph.jar
 
 == Running a set of predefined R2RML mapping examples from the command line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf (page 16.7). We expect you to have also a MySQL database installed on your computer or available for your use.
