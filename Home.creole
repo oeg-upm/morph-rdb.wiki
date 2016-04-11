@@ -23,12 +23,12 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 ## unzip examples-h2.zip
 ## cd examples-h2
 # Run the example
-## ./batch.sh
-## ./query01.sh
-## ./query02.sh
-## ./query03.sh
-## ./query04.sh
-## ./query05.sh
+## ./example1-batch-h2.sh
+## ./example1-query01-h2.sh
+## ./example1-query02-h2.sh
+## ./example1-query03-h2.sh
+## ./example1-query04-h2.sh
+## ./example1-query05-h2.sh
 
 == Running a set of predefined R2RML mapping examples from the command line (mysql) ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf (page 16.7). We expect you to have also a MySQL database installed on your computer or available for your use.
