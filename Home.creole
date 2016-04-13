@@ -8,15 +8,29 @@ In order to install morph-RDB in your computer, you must follow the following se
 ## mkdir morph
 ## cd morph
 # Download the library files used by morph-RDB
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.6.1/lib.zip
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.0/lib.zip
 ## unzip lib.zip
 # Download the latest morph-RDB jar file and rename it to morph.jar
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.6.1/morph-rdb-dist-3.6.1.jar
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.0/morph-rdb-dist-3.7.0.jar
 ## unlink morph-rdb.jar
-## ln -s morph-rdb-dist-3.6.1.jar morph-rdb.jar
+## ln -s morph-rdb-dist-3.7.0.jar morph-rdb.jar
 
 == Running a set of predefined R2RML mapping examples from the command line ==
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf (page 16.7).
+
+=== With CSV Files ===
+
+# Download the example file containing mapping, query, and properties files
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.0/examples-csv.zip
+## unzip examples-csv.zip
+## cd examples-csv
+# Run the example
+## ./example1-batch-csv.sh
+## ./example1-query01-csv.sh
+## ./example1-query02-csv.sh
+## ./example1-query03-csv.sh
+## ./example1-query04-csv.sh
+## ./example1-query05-csv.sh
 
 === With H2 ===
 
