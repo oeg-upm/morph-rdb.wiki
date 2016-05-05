@@ -21,7 +21,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 === With CSV Files ===
 
 # Download the example file containing mapping, query, and properties files
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.0/examples-csv.zip
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.5/examples-csv.zip
 ## unzip examples-csv.zip
 ## cd examples-csv
 # Run the example
