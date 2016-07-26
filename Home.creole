@@ -50,7 +50,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
 We expect you to have also a MySQL database installed on your computer or available for your use.
 
 # Download the SQL example file
-## wget https://github.com/oeg-upm/morph-rdb/raw/master/morph-examples/examples/morph_example.sql
+## wget https://raw.githubusercontent.com/oeg-upm/morph-rdb/master/morph-examples/examples-mysql/morph_example.sql
 # Import the SQL file into your MySQL database
 ## /opt/lampp/bin/mysql -uroot < morph_example.sql
 ### Note that "/opt/lampp/bin/mysql" must be replaced with the path to your mysql binary and "-uroot" must be replaced with your credentials (e.g., "-umyuser -p" or "-umyuser -pmypassword") 
