@@ -55,9 +55,9 @@ We expect you to have also a MySQL database installed on your computer or availa
 ## /opt/lampp/bin/mysql -uroot < morph_example.sql
 ### Note that "/opt/lampp/bin/mysql" must be replaced with the path to your mysql binary and "-uroot" must be replaced with your credentials (e.g., "-umyuser -p" or "-umyuser -pmypassword") 
 # Download the example file containing mapping, query, and properties files
-## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.5.3/examples.zip
-## unzip examples.zip
-## cd examples
+## wget https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.8/examples-mysql.zip
+## unzip examples-mysql.zip
+## cd examples-mysql
 # Edit the *.r2rml.properties files according to your database configuration
 # Run the example
 ## ./batch.sh
