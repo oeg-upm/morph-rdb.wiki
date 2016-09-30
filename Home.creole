@@ -60,12 +60,12 @@ We expect you to have also a MySQL database installed on your computer or availa
 ## cd examples-mysql
 # Edit the *.r2rml.properties files according to your database configuration
 # Run the example
-## ./batch.sh
-## ./query01.sh
-## ./query02.sh
-## ./query03.sh
-## ./query04.sh
-## ./query05.sh
+## ./example1-batch-mysql.sh
+## ./example1-query01-mysql.sh
+## ./example1-query02-mysql.sh
+## ./example1-query03-mysql.sh
+## ./example1-query04-mysql.sh
+## ./example1-query05-mysql.sh
 
 == Running the set of W3C Direct Mapping Test Cases using the morph-RDB automatic mappings generator from a command line ==
 The test cases that we are using in this case are the ones defined at: http://www.w3.org/TR/rdb2rdf-test-cases/
