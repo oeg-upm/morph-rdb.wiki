@@ -9,6 +9,8 @@ In order to install morph-RDB in your computer, you must follow the following se
     `git clone https://github.com/oeg-upm/morph-rdb.git`
 2. Package the project using maven
 
+   `cd morph-rdb`
+
     `mvn clean package`
 
     `cp morph-rdb-dist/target/morph-rdb-dist-3.7.8.jar morph-examples/morph-rdb.jar`
