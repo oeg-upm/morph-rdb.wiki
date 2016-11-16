@@ -13,7 +13,9 @@ In order to install morph-RDB in your computer, you must follow the following se
 
     `mvn clean package`
 
-    `cp morph-rdb-dist/target/morph-rdb-dist-3.7.8.jar morph-examples/morph-rdb.jar`
+    `cp morph-rdb-dist/target/morph-rdb-dist-3.7.8.jar morph-examples/morph-rdb.jar` (from Linux)
+
+    `copy morph-rdb-dist\target\morph-rdb-dist-3.7.8.jar morph-examples\morph-rdb.jar` (from Windows)
 
 # Running a set of predefined R2RML mapping examples from the command line
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf (page 16.7).
