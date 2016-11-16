@@ -22,17 +22,17 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
     `cd morph-examples/examples-csv/`
 2. Run the example
 
-    ./example1-batch-csv.sh
+    `./example1-batch-csv.sh`
 
-    ./example1-query01-csv.sh
+    `./example1-query01-csv.sh`
     
-    ./example1-query02-csv.sh
+    `./example1-query02-csv.sh`
 
-    ./example1-query03-csv.sh
+    `./example1-query03-csv.sh`
 
-    ./example1-query04-csv.sh
+    `./example1-query04-csv.sh`
 
-    ./example1-query05-csv.sh
+    `./example1-query05-csv.sh`
 
 ## With H2
 1. Go to the H2 example directory
