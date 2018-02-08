@@ -1,4 +1,17 @@
-# Installing morph-RDB
+# Installing morph-RDB on Windows
+In order to install morph-RDB in your computer, you must follow the following set of instructions:
+
+1. Create a new directory for the morph-RDB files
+
+    `md morph`
+
+    `cd morph`
+
+2. Download the library files used by morph-RDB from https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.5/lib.zip and extract it
+
+3. Download the latest morph-RDB jar file (https://github.com/oeg-upm/morph-rdb/releases/download/v3.7.8/morph-rdb-dist-3.7.8.jar) and rename it to morph.jar
+
+# Installing morph-RDB on Linux
 In order to install morph-RDB in your computer, you must follow the following set of instructions:
 
 1. Create a new directory for the morph-RDB files
