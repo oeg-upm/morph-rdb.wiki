@@ -1,6 +1,6 @@
 There are two different ways to install morph-RDB, using Git and Maven or manually. 
 
-# Table of contents 
+# Table of Contents 
 - [Using Git and Maven](#using-git-and-maven)
 - [Manually](#manually)
   * [On Windows](#on-windows)
@@ -34,7 +34,7 @@ In order to install morph-RDB in your computer, you must follow the following se
 
 1. Create a new directory for the morph-RDB files
 	
-	```
+    ```
     md morph
     cd morph
     ```
