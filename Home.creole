@@ -1,9 +1,13 @@
-In this page we provide some information that should be useful for users who want to install and make use of morph-RDB from a linux command line.
+# Morph-RDB
+---
+Morph-RDB (formerly called ODEMapster) is an RDB2RDF engine developed by the Ontology Engineering Group, that follows the [R2RML specification] (http://www.w3.org/TR/r2rml/). It supports two operational modes: 
 
-== Installing morph-RDB manually ==
-https://github.com/oeg-upm/morph-rdb/wiki/Manual-Installation
+- **Data upgrade**: generating RDF instances from data in a relational database.
+- **Query translation**: from SPARQL to SQL. 
 
-== Installing morph-RDB using Git and Maven ==
-https://github.com/oeg-upm/morph-rdb/wiki/Installation-using-Git-and-Maven
+For this purpose, it employs various optimisation techniques in order to generate efficient SQL queries, such as self-join elimination and subquery elimination. 
 
- 
+Morph-RDB has been tested with real queries from various Spanish/EU projects and has proven to work faster than other state-of-the-art tools available. At the moment, Morph-RDB works with MySQL, Oracle, PostgreSQL, H2, CSV files and MonetDB.
+
+---
+An easy guide for [Installation](https://github.com/oeg-upm/morph-rdb/wiki/Installation) and [Usage](https://github.com/oeg-upm/morph-rdb/wiki/Usage) is also provided. 
