@@ -61,9 +61,17 @@ We expect you to have also a MySQL database installed on your computer or availa
 
 	Note that "/opt/lampp/bin/mysql" must be replaced with the path to your mysql binary and "-uroot" must be replaced with your credentials (e.g., "-umyuser -p" or "-umyuser -pmypassword") 
 
-3. Go to the mysql example directory
+3. Download example files
 
-    `cd morph-examples/examples-mysql`
+`https://github.com/oeg-upm/morph-rdb/releases/download/morph-RDB_v3.9.17/examples-mysql.zip`
+
+4. unzip the example files
+
+`unzip examples-mysql.zip`
+
+5. Go to the mysql example directory
+
+    `cd examples-mysql`
 
 4. Edit the *.r2rml.properties files according to your database configuration (explained below, in how to run it on your own)
 
