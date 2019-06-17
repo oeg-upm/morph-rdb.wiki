@@ -80,12 +80,12 @@ We expect you to have also a MySQL database installed on your computer or availa
 	In **Linux/MacOS**:
 
     ```
-    ./example1-batch-mysql.sh
-    ./example1-query01-mysql.sh
-    ./example1-query02-mysql.sh
-    ./example1-query03-mysql.sh
-    ./example1-query04-mysql.sh
-    ./example1-query05-mysql.sh
+    sh mysql-example1-batch.sh
+    sh mysql-example1-query01.sh
+    sh mysql-example1-query02.sh
+    sh mysql-example1-query03.sh
+    sh mysql-example1-query04.sh
+    sh mysql-example1-query05.sh
     ```
 
     In **Windows**:
