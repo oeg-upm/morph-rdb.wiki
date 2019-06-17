@@ -63,11 +63,11 @@ We expect you to have also a MySQL database installed on your computer or availa
 
 3. Download example files
 
-`https://github.com/oeg-upm/morph-rdb/releases/download/morph-RDB_v3.9.17/examples-mysql.zip`
+    `wget https://github.com/oeg-upm/morph-rdb/releases/download/morph-RDB_v3.9.17/examples-mysql.zip`
 
 4. unzip the example files
 
-`unzip examples-mysql.zip`
+    `unzip examples-mysql.zip`
 
 5. Go to the mysql example directory
 
