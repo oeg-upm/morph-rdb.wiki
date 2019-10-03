@@ -48,7 +48,7 @@ The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers
     
     
 
-## With MySQL
+## With MySQL (Recommended v5.5, Experiment v8.0)
 We expect you to have also a MySQL database installed on your computer or available for your use.
 
 1. Download the SQL example file
