@@ -1,10 +1,33 @@
 There are two different ways to install morph-RDB, using Git and Maven or manually. 
 
 # Table of Contents 
+- [Using Docker and docker-compose](#using-docker)
 - [Using Git and Maven](#using-git-and-maven)
 - [Manually](#manually)
   * [On Windows](#on-windows)
   * [On Linux](#on-linux)
+
+# Using Docker
+The information provided here should be useful for users who want to install Morph-RDB using Docker and Docker-Compose. In this case, you have to follow the following instructions:
+
+1. Clone the morph-RDB repository
+
+	`git clone https://github.com/oeg-upm/morph-rdb.git`
+
+2. Create the docker image
+
+	`cd morph-rdb && docker build -t morph-rdb .`
+
+3. Run the docker image with docker-compose
+
+	`docker-compose up -d`
+
+4. Copy your mapping and property files to the config folder in your local machine (created by docker-compose inside morph-rdb folder). Remember to define the path for your results as /configs/results.[xml|nt]
+5. Run morph-rdb 
+
+	`docker exec -it morph-rdb bash run-docker.sh nameOfPropertyFile.properties`
+
+
 
 # Using Git and Maven
 The information provided here should be useful for users who want to install and make use of morph-RDB from a **linux command line**. In this case, you have to follow the following instructions:
